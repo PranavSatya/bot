@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GRIET Offline QA Bot</title>
+    <link rel="stylesheet" href="/frontend/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <h1>GRIET Offline QA Bot</h1>
+        <p>Ask questions answered only from the GRIET website knowledge base.</p>
+      </header>
+
+      <section class="chat-card">
+        <div id="messages" class="messages" aria-live="polite"></div>
+
+        <form id="ask-form" class="ask-form">
+          <label for="question" class="sr-only">Question</label>
+          <textarea
+            id="question"
+            name="question"
+            placeholder="Example: What departments are available at GRIET?"
+            rows="3"
+            required
+          ></textarea>
+
+          <div class="controls">
+            <label for="top_k">Top K</label>
+            <input id="top_k" name="top_k" type="number" min="1" max="10" value="5" />
+            <button type="submit">Ask</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <script src="/frontend/app.js"></script>
+  </body>
+</html>
