@@ -1,0 +1,11 @@
+=== URL: https://www.griet.ac.in ===
+=== SECTION: Home ===
+Gokaraju Rangaraju Institute of Engineering and Technology (GRIET) is an autonomous institution in Hyderabad, Telangana.
+
+=== URL: https://www.griet.ac.in/admissions ===
+=== SECTION: Admissions ===
+Admissions are offered for undergraduate and postgraduate engineering programs based on entrance examinations and government guidelines.
+
+=== URL: https://www.griet.ac.in/departments ===
+=== SECTION: Departments ===
+Departments include Computer Science and Engineering, Electronics and Communication Engineering, Electrical and Electronics Engineering, Mechanical Engineering, and Civil Engineering.
